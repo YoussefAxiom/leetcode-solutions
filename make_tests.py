@@ -96,7 +96,7 @@ int main(){ Solution s; ListNode* a=new ListNode(1); a->next=new ListNode(2); a-
  cout << checks << " checks, " << failures << " failures\n"; return failures?1:0; }''',
 }
 
-root = pathlib.Path("solutions")
+root = pathlib.Path(__file__).parent / "solutions"
 out = pathlib.Path("/tmp/lc-build"); out.mkdir(exist_ok=True)
 ok = fail = 0
 for name, body in TESTS.items():
