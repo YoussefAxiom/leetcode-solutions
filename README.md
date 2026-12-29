@@ -2,7 +2,7 @@
 
 25 LeetCode problems solved in C++17, each with the invariant and the complexity written above the code, and every one compiled
 and checked against its own test cases before being submitted. All 25 are accepted on the site:
-[leetcode.com/u/YoussefAxiom](https://leetcode.com/u/YoussefAxiom/) — 26 problems solved, 30 submissions, 86.67% acceptance.
+[leetcode.com/u/YoussefAxiom](https://leetcode.com/u/YoussefAxiom/), where the profile carries the live totals.
 
 ```bash
 make        # compiles all 25 solutions and runs the checks
