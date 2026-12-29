@@ -79,3 +79,9 @@ make
 ## License
 
 MIT
+
+## Interview question
+
+**Every solution here is checked by hand-written cases. What kind of bug survives that, and what would catch it?**
+
+A bug that needs an input nobody thought of - a case outside the edge cases the problem statement warns about. Hand-written cases pin the boundary conditions you already understand; they cannot find the one you do not. What catches that class is a brute-force cross-check on random small inputs (differential testing), which is exactly what cpp-stress-lab in this account does for competitive solutions.
